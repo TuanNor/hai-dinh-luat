@@ -41,6 +41,13 @@ Trong thế giới này, **thực tại nghe theo lời khẳng định nào v�
 - **6 chương truyện, 5 đồng đội, 3 cái kết**: mỗi kết là một câu trả lời cho câu hỏi *"Một thế giới chỉ có một định luật có an toàn hơn thế giới có hai không?"*
 - **3 mức độ khó**: Kể chuyện, Chiến thuật, Định luật khắc nghiệt.
 
+## Tài liệu thiết kế
+
+| Tài liệu | Đọc | PDF |
+|---|---|---|
+| Game Pitch | [Pitch_HaiDinhLuat.md](docs/Pitch_HaiDinhLuat.md) | [PDF](docs/Pitch_HaiDinhLuat.pdf) |
+| GDD (bản portfolio) | [GDD_HaiDinhLuat_portfolio.md](docs/GDD_HaiDinhLuat_portfolio.md) | [PDF](docs/GDD_HaiDinhLuat_portfolio.pdf) |
+
 ## Cách chạy
 
 1. Tải file `.zip` ở mục [Releases](https://github.com/TuanNor/hai-dinh-luat/releases/latest).
