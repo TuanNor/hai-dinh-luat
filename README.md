@@ -6,7 +6,7 @@
 <p align="center"><b>RPG theo lượt · Pixel art</b> · Windows · Bản demo</p>
 
 <p align="center">
-  <a href="https://github.com/TuanNor/hai-dinh-luat/releases/latest"><b>⬇ Tải bản demo cho Windows</b></a>
+  <a href="https://github.com/TuanNor/hai-dinh-luat/releases/latest"><b>⬇ Tải bản demo cho Windows</b></a> · <a href="https://tuannor.itch.io/hai-dinh-luat"><b>Trang itch.io</b></a>
 </p>
 
 ---
